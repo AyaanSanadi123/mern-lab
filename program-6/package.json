@@ -1,0 +1,15 @@
+{
+  "name": "program-6",
+  "version": "1.0.0",
+  "description": "**Objective:** Develop an application that takes name and email data from an HTML form and sends it as a JSON object from the client to a Node.js server using AJAX (Fetch API).",
+  "main": "server6.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
